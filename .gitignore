@@ -1,1 +1,5 @@
 .venv/
+
+# Performance optimization caches
+.cache/
+*.pkl
